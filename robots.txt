@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nanxer.it4keth2ee.top/sitemap.xml

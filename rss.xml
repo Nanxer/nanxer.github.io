@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Z1Z0RE</title>
+    <link>https://nanxer.it4keth2ee.top/</link>
+    <description>Z1Z0RE 的个人博客，记录网络安全、密码学与 CTF 学习笔记。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://nanxer.it4keth2ee.top/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>更好服务的AI</title>
+      <link>https://nanxer.it4keth2ee.top/article/7a8ebf684830bcd0/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/7a8ebf684830bcd0/</guid>
+      <pubDate>Tue, 01 Sep 2026 16:00:00 GMT</pubDate>
+      <description>人工智能技术的不断发展，使得各种大模型已经开始改变日常的生活。在代码自动化编辑与智能体辅助开发中，这点尤甚。但是如果想要拥有较好的开发效果，单纯的提问提示效…</description>
+      <category>Exploration</category><category>AI</category>
+    </item>
+    <item>
+      <title>全国大学生信息安全竞赛</title>
+      <link>https://nanxer.it4keth2ee.top/article/8cafbbd44c81924a/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/8cafbbd44c81924a/</guid>
+      <pubDate>Sun, 28 Dec 2025 16:00:00 GMT</pubDate>
+      <description>第十九届全国大学生信息安全竞赛创新能力实践赛初赛</description>
+      <category>Contest</category><category>crypto</category><category>流量分析</category><category>ccisc</category>
+    </item>
+    <item>
+      <title>e phi 不互素</title>
+      <link>https://nanxer.it4keth2ee.top/article/dc53bd4fa4f58fe5/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/dc53bd4fa4f58fe5/</guid>
+      <pubDate>Fri, 14 Nov 2025 16:00:00 GMT</pubDate>
+      <description>RSA 中 e phi 不互素的问题</description>
+      <category>Exploration</category><category>crypto</category><category>rsa</category>
+    </item>
+    <item>
+      <title>强网杯 2025</title>
+      <link>https://nanxer.it4keth2ee.top/article/d271a9c9b452963b/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/d271a9c9b452963b/</guid>
+      <pubDate>Mon, 20 Oct 2025 16:00:00 GMT</pubDate>
+      <description>第九届强网杯全国网络安全挑战赛线上赛</description>
+      <category>Contest</category><category>crypto</category><category>QWB</category>
+    </item>
+    <item>
+      <title>NewStarCTF 2025</title>
+      <link>https://nanxer.it4keth2ee.top/article/b5e663078687f898/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/b5e663078687f898/</guid>
+      <pubDate>Mon, 13 Oct 2025 16:00:00 GMT</pubDate>
+      <description>NewStarCTF 2025</description>
+      <category>Contest</category><category>crypto</category><category>pwn</category>
+    </item>
+    <item>
+      <title>0xGame 2025</title>
+      <link>https://nanxer.it4keth2ee.top/article/39550ef685e863ff/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/39550ef685e863ff/</guid>
+      <pubDate>Sat, 11 Oct 2025 16:00:00 GMT</pubDate>
+      <description>0xGame 2025</description>
+      <category>Contest</category><category>crypto</category><category>misc</category>
+    </item>
+    <item>
+      <title>离散对数</title>
+      <link>https://nanxer.it4keth2ee.top/article/b1aba9b5ee430162/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/b1aba9b5ee430162/</guid>
+      <pubDate>Wed, 08 Oct 2025 16:00:00 GMT</pubDate>
+      <description>设 G 是一个群，若存在子集使得 G 中每一个元素都可以表示为该子集元素及其逆元的有限次乘积，则称该子集为群 G 的生成集</description>
+      <category>Exploration</category><category>crypto</category><category>dlp</category>
+    </item>
+    <item>
+      <title>SageMath 安装</title>
+      <link>https://nanxer.it4keth2ee.top/article/60d89a62c95b2a77/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/60d89a62c95b2a77/</guid>
+      <pubDate>Tue, 07 Oct 2025 16:00:00 GMT</pubDate>
+      <description>SageMath 安装</description>
+      <category>Tech</category><category>sagemath</category>
+    </item>
+    <item>
+      <title>NSSCTF 格密码工坊</title>
+      <link>https://nanxer.it4keth2ee.top/article/68e81506c1c60062/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/68e81506c1c60062/</guid>
+      <pubDate>Sun, 08 Jun 2025 16:00:00 GMT</pubDate>
+      <description>NSSCTF 格密码工坊</description>
+      <category>Tech</category><category>crypto</category><category>Lattice</category>
+    </item>
+    <item>
+      <title>第三届黄河流域公安院校网络空间安全技能挑战赛</title>
+      <link>https://nanxer.it4keth2ee.top/article/7b8667c7c5f9bfbf/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/7b8667c7c5f9bfbf/</guid>
+      <pubDate>Sat, 07 Jun 2025 16:00:00 GMT</pubDate>
+      <description>第三届黄河流域公安院校网络空间安全技能挑战赛</description>
+      <category>Contest</category><category>crypto</category>
+    </item>
+    <item>
+      <title>H&amp;NCTF 2025</title>
+      <link>https://nanxer.it4keth2ee.top/article/bf424a5242022bf1/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/bf424a5242022bf1/</guid>
+      <pubDate>Sat, 07 Jun 2025 16:00:00 GMT</pubDate>
+      <description>H&amp;NCTF 2025</description>
+      <category>Contest</category><category>crypto</category>
+    </item>
+    <item>
+      <title>LitCTF 2025</title>
+      <link>https://nanxer.it4keth2ee.top/article/d4339085abe8c590/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/d4339085abe8c590/</guid>
+      <pubDate>Sat, 07 Jun 2025 16:00:00 GMT</pubDate>
+      <description>LitCTF 2025</description>
+      <category>Contest</category><category>crypto</category>
+    </item>
+    <item>
+      <title>HXCTF 2025</title>
+      <link>https://nanxer.it4keth2ee.top/article/6d83b41823bb8254/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/6d83b41823bb8254/</guid>
+      <pubDate>Sat, 17 May 2025 16:00:00 GMT</pubDate>
+      <description>HXCTF 2025</description>
+      <category>Contest</category><category>crypto</category><category>misc</category><category>web</category><category>forensics</category><category>流量分析</category>
+    </item>
+    <item>
+      <title>TGCTF 2025</title>
+      <link>https://nanxer.it4keth2ee.top/article/94ba158778b7182e/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/94ba158778b7182e/</guid>
+      <pubDate>Mon, 14 Apr 2025 16:00:00 GMT</pubDate>
+      <description>TGCTF 2025</description>
+      <category>Contest</category><category>crypto</category>
+    </item>
+    <item>
+      <title>SHCTF 2024</title>
+      <link>https://nanxer.it4keth2ee.top/article/47aef09cb48ba0bd/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/47aef09cb48ba0bd/</guid>
+      <pubDate>Sat, 28 Dec 2024 16:00:00 GMT</pubDate>
+      <description>SHCTF 2024</description>
+      <category>Contest</category><category>crypto</category>
+    </item>
+    <item>
+      <title>wargames.MYCTF 2024</title>
+      <link>https://nanxer.it4keth2ee.top/article/7a77a44a7e816467/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/7a77a44a7e816467/</guid>
+      <pubDate>Sat, 28 Dec 2024 16:00:00 GMT</pubDate>
+      <description>wargames.MYCTF 2024</description>
+      <category>Contest</category><category>crypto</category>
+    </item>
+    <item>
+      <title>0xGame 2024</title>
+      <link>https://nanxer.it4keth2ee.top/article/e4906569c67ae73a/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/e4906569c67ae73a/</guid>
+      <pubDate>Sat, 28 Dec 2024 16:00:00 GMT</pubDate>
+      <description>0xGame 2024</description>
+      <category>Contest</category><category>crypto</category>
+    </item>
+    <item>
+      <title>极客大挑战 2024</title>
+      <link>https://nanxer.it4keth2ee.top/article/e9bfbdbf754bcefe/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/e9bfbdbf754bcefe/</guid>
+      <pubDate>Sat, 28 Dec 2024 16:00:00 GMT</pubDate>
+      <description>极客大挑战 2024</description>
+      <category>Contest</category><category>crypto</category>
+    </item>
+    <item>
+      <title>NewStarCTF 2024</title>
+      <link>https://nanxer.it4keth2ee.top/article/763eb6295be631ac/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/763eb6295be631ac/</guid>
+      <pubDate>Sun, 22 Dec 2024 16:00:00 GMT</pubDate>
+      <description>NewStarCTF 2024</description>
+      <category>Contest</category><category>crypto</category><category>misc</category><category>web</category>
+    </item>
+    <item>
+      <title>MoeCTF 2024</title>
+      <link>https://nanxer.it4keth2ee.top/article/ddfc5908569b659e/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/ddfc5908569b659e/</guid>
+      <pubDate>Mon, 18 Nov 2024 16:00:00 GMT</pubDate>
+      <description>MoeCTF 2024</description>
+      <category>Contest</category><category>crypto</category><category>misc</category>
+    </item>
+    <item>
+      <title>强网杯 2024</title>
+      <link>https://nanxer.it4keth2ee.top/article/5892f6da23d30274/</link>
+      <guid isPermaLink="true">https://nanxer.it4keth2ee.top/article/5892f6da23d30274/</guid>
+      <pubDate>Tue, 12 Nov 2024 16:00:00 GMT</pubDate>
+      <description>第八届强网杯全国网络安全挑战赛线上赛</description>
+      <category>Contest</category><category>crypto</category><category>QWB</category>
+    </item>
+  </channel>
+</rss>
